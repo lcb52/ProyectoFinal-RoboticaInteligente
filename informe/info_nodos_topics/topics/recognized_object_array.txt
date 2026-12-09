@@ -1,0 +1,21 @@
+Type: object_recognition_msgs/msg/RecognizedObjectArray
+
+Publisher count: 0
+
+Subscription count: 1
+
+Node name: _NODE_NAME_UNKNOWN_
+Node namespace: _NODE_NAMESPACE_UNKNOWN_
+Topic type: object_recognition_msgs/msg/RecognizedObjectArray
+Topic type hash: RIHS01_42f5de18292707bc7582aecf95f526956a5f7f90bf9a436939107ec1e0ebbded
+Endpoint type: SUBSCRIPTION
+GID: 01.0f.2a.45.f3.1b.fa.a1.00.00.00.00.00.00.51.04
+QoS profile:
+  Reliability: BEST_EFFORT
+  History (Depth): UNKNOWN
+  Durability: VOLATILE
+  Lifespan: Infinite
+  Deadline: Infinite
+  Liveliness: AUTOMATIC
+  Liveliness lease duration: Infinite
+

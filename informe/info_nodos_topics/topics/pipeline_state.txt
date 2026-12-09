@@ -1,0 +1,66 @@
+Type: moveit_msgs/msg/PipelineState
+
+Publisher count: 4
+
+Node name: move_group
+Node namespace: /
+Topic type: moveit_msgs/msg/PipelineState
+Topic type hash: RIHS01_636740c7d9e396cec0ec8bb32603a407d460bca2b6540bc57211404a00448059
+Endpoint type: PUBLISHER
+GID: 01.0f.2a.45.f2.1b.5b.b8.00.00.00.00.00.00.71.03
+QoS profile:
+  Reliability: RELIABLE
+  History (Depth): UNKNOWN
+  Durability: TRANSIENT_LOCAL
+  Lifespan: Infinite
+  Deadline: Infinite
+  Liveliness: AUTOMATIC
+  Liveliness lease duration: Infinite
+
+Node name: move_group
+Node namespace: /
+Topic type: moveit_msgs/msg/PipelineState
+Topic type hash: RIHS01_636740c7d9e396cec0ec8bb32603a407d460bca2b6540bc57211404a00448059
+Endpoint type: PUBLISHER
+GID: 01.0f.2a.45.f2.1b.5b.b8.00.00.00.00.00.00.74.03
+QoS profile:
+  Reliability: RELIABLE
+  History (Depth): UNKNOWN
+  Durability: TRANSIENT_LOCAL
+  Lifespan: Infinite
+  Deadline: Infinite
+  Liveliness: AUTOMATIC
+  Liveliness lease duration: Infinite
+
+Node name: move_group
+Node namespace: /
+Topic type: moveit_msgs/msg/PipelineState
+Topic type hash: RIHS01_636740c7d9e396cec0ec8bb32603a407d460bca2b6540bc57211404a00448059
+Endpoint type: PUBLISHER
+GID: 01.0f.2a.45.f2.1b.5b.b8.00.00.00.00.00.00.77.03
+QoS profile:
+  Reliability: RELIABLE
+  History (Depth): UNKNOWN
+  Durability: TRANSIENT_LOCAL
+  Lifespan: Infinite
+  Deadline: Infinite
+  Liveliness: AUTOMATIC
+  Liveliness lease duration: Infinite
+
+Node name: move_group
+Node namespace: /
+Topic type: moveit_msgs/msg/PipelineState
+Topic type hash: RIHS01_636740c7d9e396cec0ec8bb32603a407d460bca2b6540bc57211404a00448059
+Endpoint type: PUBLISHER
+GID: 01.0f.2a.45.f2.1b.5b.b8.00.00.00.00.00.00.7a.03
+QoS profile:
+  Reliability: RELIABLE
+  History (Depth): UNKNOWN
+  Durability: TRANSIENT_LOCAL
+  Lifespan: Infinite
+  Deadline: Infinite
+  Liveliness: AUTOMATIC
+  Liveliness lease duration: Infinite
+
+Subscription count: 0
+

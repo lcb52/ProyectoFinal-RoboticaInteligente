@@ -1,0 +1,79 @@
+Type: trajectory_msgs/msg/JointTrajectory
+
+Publisher count: 1
+
+Node name: eval_policy
+Node namespace: /
+Topic type: trajectory_msgs/msg/JointTrajectory
+Topic type hash: RIHS01_179b33eba59d676f6d967ac71fe35e7ca2f64b2f3928f4a018cec115e213796e
+Endpoint type: PUBLISHER
+GID: 01.0f.2a.45.2b.2e.d1.d1.00.00.00.00.00.00.15.03
+QoS profile:
+  Reliability: RELIABLE
+  History (Depth): UNKNOWN
+  Durability: VOLATILE
+  Lifespan: Infinite
+  Deadline: Infinite
+  Liveliness: AUTOMATIC
+  Liveliness lease duration: Infinite
+
+Subscription count: 1
+
+Node name: scaled_joint_trajectory_controller
+Node namespace: /
+Topic type: trajectory_msgs/msg/JointTrajectory
+Topic type hash: RIHS01_179b33eba59d676f6d967ac71fe35e7ca2f64b2f3928f4a018cec115e213796e
+Endpoint type: SUBSCRIPTION
+GID: 01.0f.2a.45.bb.1b.8b.38.00.00.00.00.00.00.60.04
+QoS profile:
+  Reliability: BEST_EFFORT
+  History (Depth): UNKNOWN
+  Durability: VOLATILE
+  Lifespan: Infinite
+  Deadline: Infinite
+  Liveliness: AUTOMATIC
+  Liveliness lease duration: Infinite
+
+
+===== Frecuencia (6s) =====
+	min: 0.022s max: 0.240s std dev: 0.04121s window: 36
+average rate: 15.779
+	min: 0.004s max: 0.530s std dev: 0.07559s window: 52
+average rate: 15.495
+	min: 0.004s max: 0.530s std dev: 0.06861s window: 68
+
+===== 1 mensaje de ejemplo =====
+header:
+  stamp:
+    sec: 0
+    nanosec: 0
+  frame_id: ''
+joint_names:
+- shoulder_pan_joint
+- shoulder_lift_joint
+- elbow_joint
+- wrist_1_joint
+- wrist_2_joint
+- wrist_3_joint
+points:
+- positions:
+  - 0.5406475067138672
+  - -1.3893473148345947
+  - 1.1453806161880493
+  - -1.2629191875457764
+  - -0.19620655477046967
+  - -0.06448537111282349
+  velocities:
+  - 0.6222464442253113
+  - 0.15587864816188812
+  - -0.08404414355754852
+  - 0.2924071252346039
+  - -0.0030450127087533474
+  - 0.12000849843025208
+  accelerations: []
+  effort: []
+  time_from_start:
+    sec: 0
+    nanosec: 40000000
+---
+

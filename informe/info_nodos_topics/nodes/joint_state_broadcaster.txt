@@ -1,0 +1,26 @@
+/joint_state_broadcaster
+  Subscribers:
+    /clock: rosgraph_msgs/msg/Clock
+    /parameter_events: rcl_interfaces/msg/ParameterEvent
+  Publishers:
+    /dynamic_joint_states: control_msgs/msg/DynamicJointState
+    /joint_state_broadcaster/transition_event: lifecycle_msgs/msg/TransitionEvent
+    /joint_states: sensor_msgs/msg/JointState
+    /parameter_events: rcl_interfaces/msg/ParameterEvent
+    /rosout: rcl_interfaces/msg/Log
+  Service Servers:
+    /joint_state_broadcaster/describe_parameters: rcl_interfaces/srv/DescribeParameters
+    /joint_state_broadcaster/get_logger_levels: rcl_interfaces/srv/GetLoggerLevels
+    /joint_state_broadcaster/get_parameter_types: rcl_interfaces/srv/GetParameterTypes
+    /joint_state_broadcaster/get_parameters: rcl_interfaces/srv/GetParameters
+    /joint_state_broadcaster/get_type_description: type_description_interfaces/srv/GetTypeDescription
+    /joint_state_broadcaster/list_parameters: rcl_interfaces/srv/ListParameters
+    /joint_state_broadcaster/set_logger_levels: rcl_interfaces/srv/SetLoggerLevels
+    /joint_state_broadcaster/set_parameters: rcl_interfaces/srv/SetParameters
+    /joint_state_broadcaster/set_parameters_atomically: rcl_interfaces/srv/SetParametersAtomically
+  Service Clients:
+
+  Action Servers:
+
+  Action Clients:
+

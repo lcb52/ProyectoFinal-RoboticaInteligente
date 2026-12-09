@@ -1,0 +1,21 @@
+There are 2 nodes in the graph with the exact name "/rviz2_moveit". You are seeing information about only one of them.
+/rviz2_moveit
+  Subscribers:
+    /display_planned_path: moveit_msgs/msg/DisplayTrajectory
+    /rviz_moveit_motion_planning_display/robot_interaction_interactive_marker_topic/feedback: visualization_msgs/msg/InteractiveMarkerFeedback
+  Publishers:
+    /attached_collision_object: moveit_msgs/msg/AttachedCollisionObject
+    /rviz_moveit_motion_planning_display/robot_interaction_interactive_marker_topic/update: visualization_msgs/msg/InteractiveMarkerUpdate
+    /trajectory_execution_event: std_msgs/msg/String
+  Service Servers:
+    /rviz_moveit_motion_planning_display/robot_interaction_interactive_marker_topic/get_interactive_markers: visualization_msgs/srv/GetInteractiveMarkers
+  Service Clients:
+    /compute_cartesian_path: moveit_msgs/srv/GetCartesianPath
+    /get_planner_params: moveit_msgs/srv/GetPlannerParams
+    /query_planner_interface: moveit_msgs/srv/QueryPlannerInterfaces
+    /set_planner_params: moveit_msgs/srv/SetPlannerParams
+  Action Servers:
+
+  Action Clients:
+    /execute_trajectory: moveit_msgs/action/ExecuteTrajectory
+    /move_action: moveit_msgs/action/MoveGroup

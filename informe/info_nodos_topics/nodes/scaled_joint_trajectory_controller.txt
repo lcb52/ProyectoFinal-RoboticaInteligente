@@ -1,0 +1,28 @@
+/scaled_joint_trajectory_controller
+  Subscribers:
+    /clock: rosgraph_msgs/msg/Clock
+    /parameter_events: rcl_interfaces/msg/ParameterEvent
+    /scaled_joint_trajectory_controller/joint_trajectory: trajectory_msgs/msg/JointTrajectory
+    /scaled_joint_trajectory_controller/speed_scaling_input: control_msgs/msg/SpeedScalingFactor
+  Publishers:
+    /parameter_events: rcl_interfaces/msg/ParameterEvent
+    /rosout: rcl_interfaces/msg/Log
+    /scaled_joint_trajectory_controller/controller_state: control_msgs/msg/JointTrajectoryControllerState
+    /scaled_joint_trajectory_controller/transition_event: lifecycle_msgs/msg/TransitionEvent
+  Service Servers:
+    /scaled_joint_trajectory_controller/describe_parameters: rcl_interfaces/srv/DescribeParameters
+    /scaled_joint_trajectory_controller/get_logger_levels: rcl_interfaces/srv/GetLoggerLevels
+    /scaled_joint_trajectory_controller/get_parameter_types: rcl_interfaces/srv/GetParameterTypes
+    /scaled_joint_trajectory_controller/get_parameters: rcl_interfaces/srv/GetParameters
+    /scaled_joint_trajectory_controller/get_type_description: type_description_interfaces/srv/GetTypeDescription
+    /scaled_joint_trajectory_controller/list_parameters: rcl_interfaces/srv/ListParameters
+    /scaled_joint_trajectory_controller/query_state: control_msgs/srv/QueryTrajectoryState
+    /scaled_joint_trajectory_controller/set_logger_levels: rcl_interfaces/srv/SetLoggerLevels
+    /scaled_joint_trajectory_controller/set_parameters: rcl_interfaces/srv/SetParameters
+    /scaled_joint_trajectory_controller/set_parameters_atomically: rcl_interfaces/srv/SetParametersAtomically
+  Service Clients:
+
+  Action Servers:
+    /scaled_joint_trajectory_controller/follow_joint_trajectory: control_msgs/action/FollowJointTrajectory
+  Action Clients:
+

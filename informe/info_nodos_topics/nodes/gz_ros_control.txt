@@ -1,0 +1,20 @@
+/gz_ros_control
+  Subscribers:
+    /parameter_events: rcl_interfaces/msg/ParameterEvent
+  Publishers:
+    /parameter_events: rcl_interfaces/msg/ParameterEvent
+    /rosout: rcl_interfaces/msg/Log
+  Service Servers:
+    /gz_ros_control/describe_parameters: rcl_interfaces/srv/DescribeParameters
+    /gz_ros_control/get_parameter_types: rcl_interfaces/srv/GetParameterTypes
+    /gz_ros_control/get_parameters: rcl_interfaces/srv/GetParameters
+    /gz_ros_control/get_type_description: type_description_interfaces/srv/GetTypeDescription
+    /gz_ros_control/list_parameters: rcl_interfaces/srv/ListParameters
+    /gz_ros_control/set_parameters: rcl_interfaces/srv/SetParameters
+    /gz_ros_control/set_parameters_atomically: rcl_interfaces/srv/SetParametersAtomically
+  Service Clients:
+
+  Action Servers:
+
+  Action Clients:
+

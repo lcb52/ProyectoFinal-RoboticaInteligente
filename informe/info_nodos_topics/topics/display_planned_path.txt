@@ -1,0 +1,96 @@
+Type: moveit_msgs/msg/DisplayTrajectory
+
+Publisher count: 5
+
+Node name: move_group
+Node namespace: /
+Topic type: moveit_msgs/msg/DisplayTrajectory
+Topic type hash: RIHS01_dd351cbd6d9986eb019306910ec09236a136a02dbc0b3465707cb62f2d56e22b
+Endpoint type: PUBLISHER
+GID: 01.0f.2a.45.f2.1b.5b.b8.00.00.00.00.00.00.73.03
+QoS profile:
+  Reliability: RELIABLE
+  History (Depth): UNKNOWN
+  Durability: TRANSIENT_LOCAL
+  Lifespan: Infinite
+  Deadline: Infinite
+  Liveliness: AUTOMATIC
+  Liveliness lease duration: Infinite
+
+Node name: move_group
+Node namespace: /
+Topic type: moveit_msgs/msg/DisplayTrajectory
+Topic type hash: RIHS01_dd351cbd6d9986eb019306910ec09236a136a02dbc0b3465707cb62f2d56e22b
+Endpoint type: PUBLISHER
+GID: 01.0f.2a.45.f2.1b.5b.b8.00.00.00.00.00.00.76.03
+QoS profile:
+  Reliability: RELIABLE
+  History (Depth): UNKNOWN
+  Durability: TRANSIENT_LOCAL
+  Lifespan: Infinite
+  Deadline: Infinite
+  Liveliness: AUTOMATIC
+  Liveliness lease duration: Infinite
+
+Node name: move_group
+Node namespace: /
+Topic type: moveit_msgs/msg/DisplayTrajectory
+Topic type hash: RIHS01_dd351cbd6d9986eb019306910ec09236a136a02dbc0b3465707cb62f2d56e22b
+Endpoint type: PUBLISHER
+GID: 01.0f.2a.45.f2.1b.5b.b8.00.00.00.00.00.00.79.03
+QoS profile:
+  Reliability: RELIABLE
+  History (Depth): UNKNOWN
+  Durability: TRANSIENT_LOCAL
+  Lifespan: Infinite
+  Deadline: Infinite
+  Liveliness: AUTOMATIC
+  Liveliness lease duration: Infinite
+
+Node name: move_group
+Node namespace: /
+Topic type: moveit_msgs/msg/DisplayTrajectory
+Topic type hash: RIHS01_dd351cbd6d9986eb019306910ec09236a136a02dbc0b3465707cb62f2d56e22b
+Endpoint type: PUBLISHER
+GID: 01.0f.2a.45.f2.1b.5b.b8.00.00.00.00.00.00.7c.03
+QoS profile:
+  Reliability: RELIABLE
+  History (Depth): UNKNOWN
+  Durability: TRANSIENT_LOCAL
+  Lifespan: Infinite
+  Deadline: Infinite
+  Liveliness: AUTOMATIC
+  Liveliness lease duration: Infinite
+
+Node name: move_group
+Node namespace: /
+Topic type: moveit_msgs/msg/DisplayTrajectory
+Topic type hash: RIHS01_dd351cbd6d9986eb019306910ec09236a136a02dbc0b3465707cb62f2d56e22b
+Endpoint type: PUBLISHER
+GID: 01.0f.2a.45.f2.1b.5b.b8.00.00.00.00.00.00.a8.03
+QoS profile:
+  Reliability: RELIABLE
+  History (Depth): UNKNOWN
+  Durability: VOLATILE
+  Lifespan: Infinite
+  Deadline: Infinite
+  Liveliness: AUTOMATIC
+  Liveliness lease duration: Infinite
+
+Subscription count: 1
+
+Node name: rviz2_moveit
+Node namespace: /
+Topic type: moveit_msgs/msg/DisplayTrajectory
+Topic type hash: RIHS01_dd351cbd6d9986eb019306910ec09236a136a02dbc0b3465707cb62f2d56e22b
+Endpoint type: SUBSCRIPTION
+GID: 01.0f.2a.45.f3.1b.fa.a1.00.00.00.00.00.00.8e.04
+QoS profile:
+  Reliability: RELIABLE
+  History (Depth): UNKNOWN
+  Durability: VOLATILE
+  Lifespan: Infinite
+  Deadline: Infinite
+  Liveliness: AUTOMATIC
+  Liveliness lease duration: Infinite
+

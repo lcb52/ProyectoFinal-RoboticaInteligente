@@ -1,0 +1,21 @@
+Type: controller_manager_msgs/msg/ControllerManagerActivity
+
+Publisher count: 1
+
+Node name: controller_manager
+Node namespace: /
+Topic type: controller_manager_msgs/msg/ControllerManagerActivity
+Topic type hash: RIHS01_35b7de5d611b6780e89732de325f2f765eacdb8a7adfe5821a27af4a03a7c244
+Endpoint type: PUBLISHER
+GID: 01.0f.2a.45.bb.1b.8b.38.00.00.00.00.00.00.2b.03
+QoS profile:
+  Reliability: RELIABLE
+  History (Depth): UNKNOWN
+  Durability: TRANSIENT_LOCAL
+  Lifespan: Infinite
+  Deadline: Infinite
+  Liveliness: AUTOMATIC
+  Liveliness lease duration: Infinite
+
+Subscription count: 0
+

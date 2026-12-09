@@ -1,0 +1,42 @@
+# Resumen de topics
+
+| Topic | Tipo | Publicadores | Suscriptores |
+|---|---|---|---|
+| `/attached_collision_object` | `moveit_msgs/msg/AttachedCollisionObject` | 1 | 1 |
+| `/clicked_point` | `geometry_msgs/msg/PointStamped` | 1 | 0 |
+| `/clock` | `rosgraph_msgs/msg/Clock` | 1 | 18 |
+| `/collision_object` | `moveit_msgs/msg/CollisionObject` | 0 | 1 |
+| `/controller_manager/activity` | `controller_manager_msgs/msg/ControllerManagerActivity` | 1 | 0 |
+| `/controller_manager/introspection_data/full` | `pal_statistics_msgs/msg/Statistics` | 1 | 0 |
+| `/controller_manager/introspection_data/names` | `pal_statistics_msgs/msg/StatisticsNames` | 1 | 0 |
+| `/controller_manager/introspection_data/values` | `pal_statistics_msgs/msg/StatisticsValues` | 1 | 0 |
+| `/controller_manager/statistics/full` | `pal_statistics_msgs/msg/Statistics` | 1 | 0 |
+| `/controller_manager/statistics/names` | `pal_statistics_msgs/msg/StatisticsNames` | 1 | 0 |
+| `/controller_manager/statistics/values` | `pal_statistics_msgs/msg/StatisticsValues` | 1 | 0 |
+| `/diagnostics` | `diagnostic_msgs/msg/DiagnosticArray` | 1 | 0 |
+| `/display_contacts` | `visualization_msgs/msg/MarkerArray` | 4 | 0 |
+| `/display_planned_path` | `moveit_msgs/msg/DisplayTrajectory` | 5 | 1 |
+| `/dynamic_joint_states` | `control_msgs/msg/DynamicJointState` | 1 | 0 |
+| `/goal_pose` | `geometry_msgs/msg/PoseStamped` | 1 | 0 |
+| `/initialpose` | `geometry_msgs/msg/PoseWithCovarianceStamped` | 1 | 0 |
+| `/joint_state_broadcaster/transition_event` | `lifecycle_msgs/msg/TransitionEvent` | 1 | 0 |
+| `/joint_states` | `sensor_msgs/msg/JointState` | 1 | 4 |
+| `/monitored_planning_scene` | `moveit_msgs/msg/PlanningScene` | 1 | 1 |
+| `/parameter_events` | `rcl_interfaces/msg/ParameterEvent` | 18 | 20 |
+| `/pipeline_state` | `moveit_msgs/msg/PipelineState` | 4 | 0 |
+| `/planning_scene` | `moveit_msgs/msg/PlanningScene` | 1 | 1 |
+| `/planning_scene_world` | `moveit_msgs/msg/PlanningSceneWorld` | 1 | 1 |
+| `/recognized_object_array` | `object_recognition_msgs/msg/RecognizedObjectArray` | 0 | 1 |
+| `/robot_description_semantic` | `std_msgs/msg/String` | 1 | 0 |
+| `/robot_description` | `std_msgs/msg/String` | 1 | 1 |
+| `/rosout` | `rcl_interfaces/msg/Log` | 21 | 0 |
+| `/rviz_moveit_motion_planning_display/robot_interaction_interactive_marker_topic/feedback` | `visualization_msgs/msg/InteractiveMarkerFeedback` | 1 | 1 |
+| `/rviz_moveit_motion_planning_display/robot_interaction_interactive_marker_topic/update` | `visualization_msgs/msg/InteractiveMarkerUpdate` | 1 | 1 |
+| `/scaled_joint_trajectory_controller/controller_state` | `control_msgs/msg/JointTrajectoryControllerState` | 1 | 0 |
+| `/scaled_joint_trajectory_controller/joint_trajectory` | `trajectory_msgs/msg/JointTrajectory` | 1 | 1 |
+| `/scaled_joint_trajectory_controller/speed_scaling_input` | `control_msgs/msg/SpeedScalingFactor` | 0 | 1 |
+| `/scaled_joint_trajectory_controller/transition_event` | `lifecycle_msgs/msg/TransitionEvent` | 1 | 0 |
+| `/task_info` | `std_msgs/msg/String` | 1 | 1 |
+| `/tf_static` | `tf2_msgs/msg/TFMessage` | 1 | 5 |
+| `/tf` | `tf2_msgs/msg/TFMessage` | 1 | 5 |
+| `/trajectory_execution_event` | `std_msgs/msg/String` | 1 | 1 |

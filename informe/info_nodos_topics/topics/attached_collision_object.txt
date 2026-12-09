@@ -1,0 +1,36 @@
+Type: moveit_msgs/msg/AttachedCollisionObject
+
+Publisher count: 1
+
+Node name: rviz2_moveit
+Node namespace: /
+Topic type: moveit_msgs/msg/AttachedCollisionObject
+Topic type hash: RIHS01_7fdfe7951a33a857f20fc42c9ed410a38d06dd0c209ac774ecea746dc487dc41
+Endpoint type: PUBLISHER
+GID: 01.0f.2a.45.f3.1b.fa.a1.00.00.00.00.00.00.9a.03
+QoS profile:
+  Reliability: RELIABLE
+  History (Depth): UNKNOWN
+  Durability: VOLATILE
+  Lifespan: Infinite
+  Deadline: Infinite
+  Liveliness: AUTOMATIC
+  Liveliness lease duration: Infinite
+
+Subscription count: 1
+
+Node name: move_group_private_106339182724480
+Node namespace: /
+Topic type: moveit_msgs/msg/AttachedCollisionObject
+Topic type hash: RIHS01_7fdfe7951a33a857f20fc42c9ed410a38d06dd0c209ac774ecea746dc487dc41
+Endpoint type: SUBSCRIPTION
+GID: 01.0f.2a.45.f2.1b.5b.b8.00.00.00.00.00.00.68.04
+QoS profile:
+  Reliability: RELIABLE
+  History (Depth): UNKNOWN
+  Durability: VOLATILE
+  Lifespan: Infinite
+  Deadline: Infinite
+  Liveliness: AUTOMATIC
+  Liveliness lease duration: Infinite
+

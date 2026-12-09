@@ -1,0 +1,21 @@
+Type: pal_statistics_msgs/msg/StatisticsValues
+
+Publisher count: 1
+
+Node name: controller_manager
+Node namespace: /
+Topic type: pal_statistics_msgs/msg/StatisticsValues
+Topic type hash: RIHS01_5227587e2d85c96fe55d619607437b847a1d65665a8e00aeb3b716bc56bd200a
+Endpoint type: PUBLISHER
+GID: 01.0f.2a.45.bb.1b.8b.38.00.00.00.00.00.00.2e.03
+QoS profile:
+  Reliability: BEST_EFFORT
+  History (Depth): UNKNOWN
+  Durability: TRANSIENT_LOCAL
+  Lifespan: Infinite
+  Deadline: Infinite
+  Liveliness: AUTOMATIC
+  Liveliness lease duration: Infinite
+
+Subscription count: 0
+

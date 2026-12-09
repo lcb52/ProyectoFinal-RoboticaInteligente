@@ -1,0 +1,115 @@
+Type: control_msgs/msg/JointTrajectoryControllerState
+
+Publisher count: 1
+
+Node name: scaled_joint_trajectory_controller
+Node namespace: /
+Topic type: control_msgs/msg/JointTrajectoryControllerState
+Topic type hash: RIHS01_51d8dd89cc624cbe9daaeeb4d80d6de9b86168ffdc3be41fefc0953e3c26e480
+Endpoint type: PUBLISHER
+GID: 01.0f.2a.45.bb.1b.8b.38.00.00.00.00.00.00.61.03
+QoS profile:
+  Reliability: RELIABLE
+  History (Depth): UNKNOWN
+  Durability: TRANSIENT_LOCAL
+  Lifespan: Infinite
+  Deadline: Infinite
+  Liveliness: AUTOMATIC
+  Liveliness lease duration: Infinite
+
+Subscription count: 0
+
+
+===== Frecuencia (6s) =====
+average rate: 494.386
+	min: 0.002s max: 0.004s std dev: 0.00026s window: 1486
+average rate: 489.234
+	min: 0.001s max: 0.035s std dev: 0.00081s window: 1960
+failed to initialize wait set: the given context is not valid, either rcl_init() was not called or rcl_shutdown() was called., at ./src/rcl/wait.c:130
+
+===== 1 mensaje de ejemplo =====
+A message was lost!!!
+	total count change:1
+	total count: 1---
+header:
+  stamp:
+    sec: 750
+    nanosec: 860000000
+  frame_id: ''
+joint_names:
+- shoulder_pan_joint
+- shoulder_lift_joint
+- elbow_joint
+- wrist_1_joint
+- wrist_2_joint
+- wrist_3_joint
+reference:
+  positions:
+  - -0.2548469007015228
+  - -1.599350929260254
+  - 0.9497026801109314
+  - -1.6482616662979126
+  - -0.1464017629623413
+  - -0.1675514131784439
+  velocities:
+  - -0.1242908388376236
+  - -0.022345565259456635
+  - 0.44638535380363464
+  - -0.04113437235355377
+  - -0.07125010341405869
+  - -0.08683902025222778
+  accelerations:
+  - 0.0
+  - 0.0
+  - 0.0
+  - 0.0
+  - 0.0
+  - 0.0
+  effort: []
+  time_from_start:
+    sec: 0
+    nanosec: 40000000
+feedback:
+  positions:
+  - -0.24983347039857642
+  - -1.5987825170688879
+  - 0.9337894646899935
+  - -1.6469976375468633
+  - -0.14388349624009059
+  - -0.164837718947615
+  velocities:
+  - -0.2785239057209586
+  - -0.031578455037771694
+  - 0.8840675235581601
+  - -0.07022381925049254
+  - -0.1399037069436375
+  - -0.15076079059992895
+  accelerations: []
+  effort: []
+  time_from_start:
+    sec: 0
+    nanosec: 40000000
+error:
+  positions:
+  - -0.005013430302946403
+  - -0.0005684121913660523
+  - 0.01591321542093793
+  - -0.001264028751049251
+  - -0.0025182667222507227
+  - -0.0027136942308287892
+  velocities:
+  - 0.0
+  - 0.0
+  - 0.0
+  - 0.0
+  - 0.0
+  - 0.0
+  accelerations: []
+  effort: []
+  time_from_start:
+    sec: 0
+    nanosec: 0
+output:
+  positions:
+  - -0.2548469007015228
+  - -1.5993509292

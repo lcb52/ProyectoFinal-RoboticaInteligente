@@ -1,0 +1,21 @@
+Type: control_msgs/msg/SpeedScalingFactor
+
+Publisher count: 0
+
+Subscription count: 1
+
+Node name: scaled_joint_trajectory_controller
+Node namespace: /
+Topic type: control_msgs/msg/SpeedScalingFactor
+Topic type hash: RIHS01_0c240f349f2b74e33e8741f83e0f196ddeb6585923663876ed3c1f51f0566037
+Endpoint type: SUBSCRIPTION
+GID: 01.0f.2a.45.bb.1b.8b.38.00.00.00.00.00.00.6c.04
+QoS profile:
+  Reliability: BEST_EFFORT
+  History (Depth): UNKNOWN
+  Durability: TRANSIENT_LOCAL
+  Lifespan: Infinite
+  Deadline: Infinite
+  Liveliness: AUTOMATIC
+  Liveliness lease duration: Infinite
+

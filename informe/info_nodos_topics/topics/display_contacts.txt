@@ -1,0 +1,66 @@
+Type: visualization_msgs/msg/MarkerArray
+
+Publisher count: 4
+
+Node name: move_group
+Node namespace: /
+Topic type: visualization_msgs/msg/MarkerArray
+Topic type hash: RIHS01_86cb8800b6fb05b5eff1abd7a56f62a5641d3ae9a1c29e78e67e704f1d067dcf
+Endpoint type: PUBLISHER
+GID: 01.0f.2a.45.f2.1b.5b.b8.00.00.00.00.00.00.72.03
+QoS profile:
+  Reliability: RELIABLE
+  History (Depth): UNKNOWN
+  Durability: TRANSIENT_LOCAL
+  Lifespan: Infinite
+  Deadline: Infinite
+  Liveliness: AUTOMATIC
+  Liveliness lease duration: Infinite
+
+Node name: move_group
+Node namespace: /
+Topic type: visualization_msgs/msg/MarkerArray
+Topic type hash: RIHS01_86cb8800b6fb05b5eff1abd7a56f62a5641d3ae9a1c29e78e67e704f1d067dcf
+Endpoint type: PUBLISHER
+GID: 01.0f.2a.45.f2.1b.5b.b8.00.00.00.00.00.00.75.03
+QoS profile:
+  Reliability: RELIABLE
+  History (Depth): UNKNOWN
+  Durability: TRANSIENT_LOCAL
+  Lifespan: Infinite
+  Deadline: Infinite
+  Liveliness: AUTOMATIC
+  Liveliness lease duration: Infinite
+
+Node name: move_group
+Node namespace: /
+Topic type: visualization_msgs/msg/MarkerArray
+Topic type hash: RIHS01_86cb8800b6fb05b5eff1abd7a56f62a5641d3ae9a1c29e78e67e704f1d067dcf
+Endpoint type: PUBLISHER
+GID: 01.0f.2a.45.f2.1b.5b.b8.00.00.00.00.00.00.78.03
+QoS profile:
+  Reliability: RELIABLE
+  History (Depth): UNKNOWN
+  Durability: TRANSIENT_LOCAL
+  Lifespan: Infinite
+  Deadline: Infinite
+  Liveliness: AUTOMATIC
+  Liveliness lease duration: Infinite
+
+Node name: move_group
+Node namespace: /
+Topic type: visualization_msgs/msg/MarkerArray
+Topic type hash: RIHS01_86cb8800b6fb05b5eff1abd7a56f62a5641d3ae9a1c29e78e67e704f1d067dcf
+Endpoint type: PUBLISHER
+GID: 01.0f.2a.45.f2.1b.5b.b8.00.00.00.00.00.00.7b.03
+QoS profile:
+  Reliability: RELIABLE
+  History (Depth): UNKNOWN
+  Durability: TRANSIENT_LOCAL
+  Lifespan: Infinite
+  Deadline: Infinite
+  Liveliness: AUTOMATIC
+  Liveliness lease duration: Infinite
+
+Subscription count: 0
+

@@ -1,0 +1,23 @@
+/task_visualizer
+  Subscribers:
+    /joint_states: sensor_msgs/msg/JointState
+    /task_info: std_msgs/msg/String
+    /tf: tf2_msgs/msg/TFMessage
+    /tf_static: tf2_msgs/msg/TFMessage
+  Publishers:
+    /parameter_events: rcl_interfaces/msg/ParameterEvent
+    /rosout: rcl_interfaces/msg/Log
+  Service Servers:
+    /task_visualizer/describe_parameters: rcl_interfaces/srv/DescribeParameters
+    /task_visualizer/get_parameter_types: rcl_interfaces/srv/GetParameterTypes
+    /task_visualizer/get_parameters: rcl_interfaces/srv/GetParameters
+    /task_visualizer/get_type_description: type_description_interfaces/srv/GetTypeDescription
+    /task_visualizer/list_parameters: rcl_interfaces/srv/ListParameters
+    /task_visualizer/set_parameters: rcl_interfaces/srv/SetParameters
+    /task_visualizer/set_parameters_atomically: rcl_interfaces/srv/SetParametersAtomically
+  Service Clients:
+    /compute_fk: moveit_msgs/srv/GetPositionFK
+  Action Servers:
+
+  Action Clients:
+
