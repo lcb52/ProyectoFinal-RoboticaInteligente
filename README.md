@@ -22,7 +22,6 @@ automáticamente.
 - [Nodos y tópicos](#nodos-y-tópicos)
 - [Datos y modelos](#datos-y-modelos)
 - [Parámetros](#parámetros)
-- [Solución de problemas](#solución-de-problemas)
 - [Informe](#informe)
 - [Autores](#autores)
 - [Licencia](#licencia)
